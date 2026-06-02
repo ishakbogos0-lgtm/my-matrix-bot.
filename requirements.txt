@@ -1,0 +1,3 @@
+ctrader-open-api
+redis
+numpy
